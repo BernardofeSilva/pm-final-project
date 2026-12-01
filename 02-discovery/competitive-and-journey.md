@@ -12,4 +12,4 @@
 5. Falls back to a DVD.
 - **Core frustration, the exact moment the process feels most “broken”:** After a lengthy search, Priya still has no appealing choice. The catalog feels large, but it hasn’t helped her decide what to watch.
 - **The evidence, a specific quote or behavior from the research that proves this:** Priya says, “I open the app, scroll for like twenty minutes, and close it without watching anything. There’s 15,000 titles but nothing I actually want. I ended up going back to a DVD.”
-- **Your journey map, a shareable link, or the map file you committed (e.g. journey-map.html):** _(not filled in)_
+- **Your journey map, a shareable link, or the map file you committed (e.g. journey-map.html):** journey-map.html
