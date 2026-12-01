@@ -6,7 +6,7 @@
 
 ## Finalized product hypothesis
 
-> Based on [qual + quant evidence], I believe that [solving X] for [persona] will result in [outcome], as measured by a [X%] change in [success metric]. I will protect [guardrail metric] and make a go/no-go decision after [decision window].
+> Based on Priya’s interview describing about 20 minutes of browsing before leaving StreamLine without watching and the supplied funnel figure showing only 11% of sessions reach 30+ minutes, I believe that providing a human-led Spotlight starting point for eligible Wanderer viewers who struggle to choose will result in more sustained viewing, as measured by a 10% relative increase in sessions reaching 30+ minutes (from 11.0% to 12.1%). I will protect daily active users and make a go/no-go decision after three months, comparing results with a comparable control group.
 
 ## Success metrics
 
